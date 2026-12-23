@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Pot Pals</string>
+    <color name="sky">#CFE6FA</color>
+    <style name="Theme.PotPals" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sky</item>
+    </style>
+</resources>
